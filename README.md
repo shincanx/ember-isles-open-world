@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/best-open-world-game-20261224-0000/shincanx/ember-isles-open-world/rank.svg)
 ![reward](https://make.fun/badge/best-open-world-game-20261224-0000/shincanx/ember-isles-open-world/reward.svg)
 
-An original open world game built for the [make.fun best open world game bounty](https://make.fun/c/best-open-world-game-20261224-0000).
+An original open world game built for the [make.fun best open world game bounty](https://make.fun/bounty/best-open-world-game-20261224-0000) (https://make.fun/c/best-open-world-game-20261224-0000).
 
 You are the lantern-keeper of Port Lumen. Five beacons have gone cold across
 one island and two offshore islets. Cross the world on foot and by sail
