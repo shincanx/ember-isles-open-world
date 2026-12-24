@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Isles — relight the five beacons</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #16324f;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #game {
+    display: block;
+    cursor: grab;
+  }
+  #game:active { cursor: grabbing; }
+  #fallback {
+    position: fixed;
+    inset: auto 16px 64px 16px;
+    color: #fff6df;
+    text-align: center;
+    pointer-events: none;
+    text-shadow: 0 1px 6px rgba(10, 20, 40, 0.8);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Ember Isles open world game"></canvas>
+<div id="fallback">Ember Isles — WASD to walk, drag the mouse to look, E to light a beacon or board the skiff, M for the map.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
